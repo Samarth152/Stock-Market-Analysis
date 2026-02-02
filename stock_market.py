@@ -152,6 +152,8 @@ styled_button("Predict Price (ML)", predict_price).pack(pady=8)
 # Portfolio Section
 
 tk.Label(card, text="Portfolio Management",
+         
+         
          bg=CARD_COLOR, fg=ACCENT,
          font=("Helvetica", 15, "bold")).pack(pady=(20, 10))
 
